@@ -1,4 +1,97 @@
 {
+ "match": {
+  "rounds": [
+   {
+    "round": 0,
+    "image": "match_0.png",
+    "pass": false,
+    "failed": [
+     "exposure_stops",
+     "contrast_ratio",
+     "tint_red",
+     "tint_green",
+     "tint_blue",
+     "mean_abs_error"
+    ],
+    "delta": {
+     "mean_abs_error": 0.1567,
+     "exposure_stops": 0.682,
+     "luma_shift": 0.1539,
+     "rgb_shift": [
+      0.1342,
+      0.1572,
+      0.1787
+     ],
+     "contrast_ratio": 0.798,
+     "luma_correlation": 0.9941
+    }
+   },
+   {
+    "round": 1,
+    "image": "match_1.png",
+    "pass": false,
+    "failed": [
+     "exposure_stops",
+     "tint_red",
+     "tint_green",
+     "tint_blue",
+     "mean_abs_error"
+    ],
+    "delta": {
+     "mean_abs_error": 0.0825,
+     "exposure_stops": 0.372,
+     "luma_shift": 0.0804,
+     "rgb_shift": [
+      0.0732,
+      0.0812,
+      0.0931
+     ],
+     "contrast_ratio": 0.914,
+     "luma_correlation": 0.9982
+    }
+   },
+   {
+    "round": 2,
+    "image": "match_2.png",
+    "pass": false,
+    "failed": [
+     "tint_blue"
+    ],
+    "delta": {
+     "mean_abs_error": 0.0376,
+     "exposure_stops": 0.173,
+     "luma_shift": 0.0364,
+     "rgb_shift": [
+      0.0361,
+      0.0361,
+      0.0408
+     ],
+     "contrast_ratio": 0.959,
+     "luma_correlation": 0.9997
+    }
+   },
+   {
+    "round": 3,
+    "image": "match_3.png",
+    "pass": true,
+    "failed": [],
+    "delta": {
+     "mean_abs_error": 0.0157,
+     "exposure_stops": 0.071,
+     "luma_shift": 0.0152,
+     "rgb_shift": [
+      0.0164,
+      0.0147,
+      0.0161
+     ],
+     "contrast_ratio": 0.976,
+     "luma_correlation": 0.9999
+    }
+   }
+  ],
+  "samples": 24,
+  "start": "lights x3, colour (0.75, 0.85, 1.0), world x3"
+ },
  "crate": [
   {
    "gate": "build-prop",
@@ -1626,13 +1719,13 @@
       720
      ],
      "mean_luma": 0.2791,
-     "p5": 0.1406,
-     "p95": 0.4748,
+     "p5": 0.1405,
+     "p95": 0.4747,
      "clip_black": 0.0,
      "clip_white": 0.0,
      "mean_saturation": 0.0923,
      "mean_rgb": [
-      0.2835,
+      0.2834,
       0.2778,
       0.2789
      ],
@@ -1644,19 +1737,19 @@
        "share": 0.386
       },
       {
-       "hex": "#4e4f50",
-       "share": 0.292
+       "hex": "#4f4f50",
+       "share": 0.29
       },
       {
        "hex": "#6e6e70",
-       "share": 0.17
+       "share": 0.169
       },
       {
-       "hex": "#2c2722",
-       "share": 0.142
+       "hex": "#2c2723",
+       "share": 0.144
       },
       {
-       "hex": "#f0c0a7",
+       "hex": "#efbfa6",
        "share": 0.011
       }
      ]
@@ -1827,13 +1920,13 @@
     },
     {
      "name": "subject_fit_min",
-     "value": 0.8,
+     "value": 0.8001,
      "ok": true,
      "limit": ">= 0.6400000000000001"
     },
     {
      "name": "subject_fit_max",
-     "value": 0.8,
+     "value": 0.8001,
      "ok": true,
      "limit": "<= 0.98"
     }
@@ -1850,10 +1943,10 @@
      ],
      "fill": 0.6007,
      "span": [
-      0.8,
+      0.8001,
       0.7509
      ],
-     "fit": 0.8,
+     "fit": 0.8001,
      "margin": 0.0486
     },
     "camera": "gauge_cam",
@@ -2085,98 +2178,5 @@
     "out": "gallery/_work/scatter.png"
    }
   }
- ],
- "match": {
-  "rounds": [
-   {
-    "round": 0,
-    "image": "match_0.png",
-    "pass": false,
-    "failed": [
-     "exposure_stops",
-     "contrast_ratio",
-     "tint_red",
-     "tint_green",
-     "tint_blue",
-     "mean_abs_error"
-    ],
-    "delta": {
-     "mean_abs_error": 0.1567,
-     "exposure_stops": 0.682,
-     "luma_shift": 0.1539,
-     "rgb_shift": [
-      0.1342,
-      0.1572,
-      0.1787
-     ],
-     "contrast_ratio": 0.798,
-     "luma_correlation": 0.9941
-    }
-   },
-   {
-    "round": 1,
-    "image": "match_1.png",
-    "pass": false,
-    "failed": [
-     "exposure_stops",
-     "tint_red",
-     "tint_green",
-     "tint_blue",
-     "mean_abs_error"
-    ],
-    "delta": {
-     "mean_abs_error": 0.0825,
-     "exposure_stops": 0.372,
-     "luma_shift": 0.0804,
-     "rgb_shift": [
-      0.0732,
-      0.0812,
-      0.0931
-     ],
-     "contrast_ratio": 0.914,
-     "luma_correlation": 0.9982
-    }
-   },
-   {
-    "round": 2,
-    "image": "match_2.png",
-    "pass": false,
-    "failed": [
-     "tint_blue"
-    ],
-    "delta": {
-     "mean_abs_error": 0.0376,
-     "exposure_stops": 0.173,
-     "luma_shift": 0.0364,
-     "rgb_shift": [
-      0.0361,
-      0.0361,
-      0.0408
-     ],
-     "contrast_ratio": 0.959,
-     "luma_correlation": 0.9997
-    }
-   },
-   {
-    "round": 3,
-    "image": "match_3.png",
-    "pass": true,
-    "failed": [],
-    "delta": {
-     "mean_abs_error": 0.0157,
-     "exposure_stops": 0.071,
-     "luma_shift": 0.0152,
-     "rgb_shift": [
-      0.0164,
-      0.0147,
-      0.0161
-     ],
-     "contrast_ratio": 0.976,
-     "luma_correlation": 0.9999
-    }
-   }
-  ],
-  "samples": 24,
-  "start": "lights x3, colour (0.75, 0.85, 1.0), world x3"
- }
+ ]
 }

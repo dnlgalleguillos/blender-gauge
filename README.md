@@ -18,7 +18,7 @@ The agent fixes what failed, runs the gate again, and stops when it passes. The 
 
 ## Gallery
 
-Every image below was produced by the skills' own scripts (`gallery/`), and every one passed its gates. Results are in [`assets/gallery/gates.json`](assets/gallery/gates.json). Rendered with Cycles on a 4-core CPU, 1280x720, 96 samples, AgX.
+Every image below was produced by the skills' own scripts (`gallery/`), and every one passed its gates. Results are in [`assets/gallery/gates.json`](assets/gallery/gates.json). Rendered with Cycles on an 8-core CPU, 1280x720, 96 samples, AgX.
 
 | | |
 |---|---|
@@ -86,7 +86,7 @@ The tests exercise the failing cases too: a gate that cannot fail is not a gate.
 
 - Version 0.1.0. Verified on Blender 5.3.0 Alpha (Linux, first eight skills) and 5.4.0 Alpha (macOS, all nine). Other 5.x builds should work but are untested.
 - Nine skills. Not covered yet: rigging, animation, simulation, sculpting. Baking has no UDIM support.
-- Gallery renders use CPU Cycles; render times (2-3 minutes each) depend on your machine.
+- Gallery renders use CPU Cycles; render times (under a minute each on 8 cores, 2-3 minutes on 4) depend on your machine.
 - `gauge-reference` measures the displayed image (after the view transform), so a large exposure mistake takes two or three rounds to converge.
 
 ## Credits and licence
