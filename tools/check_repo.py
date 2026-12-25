@@ -16,7 +16,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
-HELPERS = {"gauge.py", "kit.py", "presets.py", "run_headless.py"}  # modules and tools, not gate scripts
+HELPERS = {"gauge.py", "kit.py", "presets.py", "run_headless.py", "uvkit.py"}  # modules and tools, not gate scripts
 MAX_DESC, MAX_TOKENS = 400, 2500
 errors, warnings = [], []
 

@@ -72,7 +72,8 @@ def cylinder(name, radius=0.1, depth=0.2, segments=32, bevel=0.0, bevel_segments
     bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=False, segments=segments, radius1=radius, radius2=radius,
                           depth=depth, matrix=Matrix.Identity(4))
     if bevel > 0:
-        cap_edges = [e for e in bm.edges if all(abs(abs(v.co.z) - depth / 2) < 1e-6 for v in e.verts)]
+        # both ends at the same height: the vertical edges also run from cap to cap, bevelling them folds the corners
+        cap_edges = [e for e in bm.edges if abs(e.verts[0].co.z - e.verts[1].co.z) < 1e-6]
         bmesh.ops.bevel(bm, geom=cap_edges, offset=min(bevel, radius * 0.45, depth * 0.45), segments=bevel_segments,
                         profile=0.5, affect="EDGES")
     return _finish(name, bm, loc, rot, collection, smooth_angle)
