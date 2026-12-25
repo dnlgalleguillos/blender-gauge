@@ -32,6 +32,7 @@ Never run heavy final renders in a live session (it freezes Blender and a crash 
 | units, naming, collections, transforms | `gauge-scene` |
 | meshes, bevels, props, mesh defects | `gauge-modeling` |
 | materials, node graphs, textures | `gauge-materials` |
+| UV unwrapping, atlases, baking normal / AO / material maps | `gauge-uv-bake` |
 | procedural geometry, instancing | `gauge-geonodes` |
 | lights, camera framing, render, exposure | `gauge-light-render` |
 | copy a look from an image or node screenshot | `gauge-reference` |

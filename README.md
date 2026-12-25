@@ -40,6 +40,7 @@ Every image below was produced by the skills' own scripts (`gallery/`), and ever
 | [`gauge-scene`](skills/gauge-scene/SKILL.md) | Units, applied scale, names, collections; safe tidy with dry run | hygiene |
 | [`gauge-modeling`](skills/gauge-modeling/SKILL.md) | Bevelled parts kit built with `bmesh`, hole cutting, prop builder, mesh repair | n-gons, holes, inverted normals, duplicate / loose geometry, UV density |
 | [`gauge-materials`](skills/gauge-materials/SKILL.md) | Material presets as node specs, spec builder, swatch sheet | colour spaces, albedo range, metallic and roughness sanity, links |
+| [`gauge-uv-bake`](skills/gauge-uv-bake/SKILL.md) | Unwrap and atlas packing with a margin in pixels; bakes normal, AO, color, roughness, metallic and emission | overlaps, island spacing, stretch, texel density, missed rays, inward normals |
 | [`gauge-geonodes`](skills/gauge-geonodes/SKILL.md) | JSON recipes (height grid, radial array, surface scatter), input helper for 5.x | instance count, size, neighbour steps, empty output |
 | [`gauge-light-render`](skills/gauge-light-render/SKILL.md) | Camera framing solved by bisection, rigs sized to the subject, presets, turntable | exposure, clipping, contrast, cropping, lights in shot |
 | [`gauge-reference`](skills/gauge-reference/SKILL.md) | Copy a look from an image or node screenshots, with measured corrections | exposure in stops, contrast ratio, tint, error |
@@ -75,7 +76,7 @@ FAIL mesh-health
 
 ```bash
 python tools/check_repo.py      # static checks, no Blender
-python tools/run_tests.py       # + 68 tests, one headless Blender launch per suite
+python tools/run_tests.py       # + 85 tests, one headless Blender launch per suite
 python gallery/build_gallery.py # re-render the gallery (add --quick for a fast pass)
 ```
 
@@ -83,8 +84,8 @@ The tests exercise the failing cases too: a gate that cannot fail is not a gate.
 
 ## Status and limits
 
-- Version 0.1.0. Verified only on Blender 5.3.0 Alpha (Linux). Other 5.x builds should work but are untested.
-- Eight skills. Not covered yet: rigging, animation, UV unwrapping and baking, simulation, sculpting.
+- Version 0.1.0. Verified on Blender 5.3.0 Alpha (Linux, first eight skills) and 5.4.0 Alpha (macOS, all nine). Other 5.x builds should work but are untested.
+- Nine skills. Not covered yet: rigging, animation, simulation, sculpting. Baking has no UDIM support.
 - Gallery renders use CPU Cycles; render times (2-3 minutes each) depend on your machine.
 - `gauge-reference` measures the displayed image (after the view transform), so a large exposure mistake takes two or three rounds to converge.
 

@@ -6,7 +6,7 @@
     {
       "name": "blender-gauge",
       "source": "./",
-      "description": "8 skills that build in Blender and verify the result with numbers: scene, modeling, materials, Geometry Nodes, light and render, reference matching, export"
+      "description": "9 skills that build in Blender and verify the result with numbers: scene, modeling, materials, UV and baking, Geometry Nodes, light and render, reference matching, export"
     }
   ]
 }

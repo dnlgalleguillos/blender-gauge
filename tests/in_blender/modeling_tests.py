@@ -21,6 +21,17 @@ def kit_builds_measured_parts():
 
 
 @test
+def bevelled_cylinder_has_no_folded_faces():
+    fresh()
+    for segments, bevel, steps in ((32, 0.01, 2), (12, 0.02, 3), (64, 0.004, 1)):
+        c = kit.cylinder("c", 0.1, 0.3, segments, bevel=bevel, bevel_segments=steps)
+        inward = [p.index for p in c.data.polygons if p.normal.dot(p.center) <= 0]  # convex and centred on the origin
+        assert not inward, f"{len(inward)} faces point inwards with {segments} segments"
+        # side + two caps + the bevel rings: only the cap edges are bevelled, not the vertical ones
+        assert len(c.data.polygons) == segments * (1 + 2 * steps) + 2, len(c.data.polygons)
+
+
+@test
 def rebuild_replaces_not_duplicates():
     fresh()
     kit.rounded_box("same", (1, 1, 1))

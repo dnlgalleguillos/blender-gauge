@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- `gauge-uv-bake`: ninth skill. Unwrap and atlas packing, a UV layout gate (overlap, island gap in pixels, stretch, texel density) and a bake script that checks missed rays, normal direction and the written files. 16 tests.
+- Fixed `kit.cylinder` with a bevel: the vertical edges were bevelled too, which left inward-facing faces at the rims.
 - `examples/wavy-cubes`: a full procedural scene (instanced bevelled cubes, noise-lifted grid, attribute-driven two-colour material, grazing camera with DoF) with its render, README and 3 tests.
 - CI: GitHub Actions runs the static checks on every push and pull request.
 
